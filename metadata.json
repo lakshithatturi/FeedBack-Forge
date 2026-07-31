@@ -1,0 +1,6 @@
+{
+  "name": "FeedbackForge",
+  "description": "Tailored AI-powered feedback forms generator, editor, distribution, and analytics platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
